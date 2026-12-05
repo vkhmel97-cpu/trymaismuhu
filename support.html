@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Підтримка · Тримай смугу</title><link rel="icon" type="image/png" href="favicon.png"><style>@font-face{font-family:"PS2P";font-display:swap;src:url(press-start-2p-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491}@font-face{font-family:"PS2P";src:url(press-start-2p-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF}body{margin:0;background:#0d1220;color:#e6e9ef;font:16px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:24px 20px 60px}a{color:#7fb8ff}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:10px;color:#ffce54;text-decoration:none;font:400 11px/1.4 "PS2P",monospace;letter-spacing:1px}
+.brand img{width:36px;height:36px;image-rendering:pixelated}
+.lang button{background:none;border:2px solid #28344e;color:#9aa6b8;padding:6px 10px;font:700 12px monospace;cursor:pointer}.lang button.on{border-color:#ffce54;color:#ffce54}
+h1{color:#ffce54;font:400 18px/1.5 "PS2P",monospace;margin:0 0 6px}h2{color:#ffce54;font-size:18px;margin:28px 0 8px}
+.muted{color:#9aa6b8;font-size:14px}footer{margin-top:40px;border-top:1px solid #28344e;padding-top:16px;color:#9aa6b8;font-size:14px}
+[data-en]{display:none}html[lang=en] [data-uk]{display:none}html[lang=en] [data-en]{display:revert}</style></head><body><div class="w">
+<header><a class="brand" href="./"><img src="icon.png" alt=""><span><span data-uk>ТРИМАЙ СМУГУ</span><span data-en>HOLD THE LINE</span></span></a><div class="lang"><button id="bUk" class="on" type="button">УКР</button><button id="bEn" type="button">EN</button></div></header>
+
+<div data-uk>
+<h1>Підтримка</h1><p>Пишіть на <a href="mailto:holdthedroneline.game@gmail.com">holdthedroneline.game@gmail.com</a>, відповідаємо протягом 2 робочих днів. Опишіть пристрій (модель, версію Android чи iOS) і що сталося; скриншот дуже допомагає.</p>
+<h2>Часті питання</h2>
+<p><b>Чи потрібен інтернет?</b><br>Ні, гра працює офлайн.</p>
+<p><b>Де зберігається прогрес?</b><br>На вашому пристрої. Прогрес зберігається на початку кожної доби; після перемоги чи поразки кампанія починається заново.</p>
+<p><b>Як вимкнути звук чи музику?</b><br>Кнопка «?» у грі → «Звук» або «Музика».</p>
+<p><b>Як повернути кошти?</b><br>Повернення робить магазин: Google Play — через сторінку замовлення в акаунті Google, App Store — на reportaproblem.apple.com.</p>
+<p><b>Я вчитель, хочу провести урок із грою.</b><br>Напишіть нам на пошту: розповімо про сценарій уроку й доступ для класу.</p>
+<p><b>Гра про реальну війну?</b><br>Це спрощена модель, побудована на розмовах із військовими: сторони умовні, частина цифр — ігрові припущення.</p>
+</div>
+<div data-en>
+<h1>Support</h1><p>Email <a href="mailto:holdthedroneline.game@gmail.com">holdthedroneline.game@gmail.com</a>, we reply within 2 business days. Tell us your device (model, Android or iOS version) and what happened; a screenshot helps a lot.</p>
+<h2>FAQ</h2>
+<p><b>Do I need the internet?</b><br>No, the game works offline.</p>
+<p><b>Where is my progress saved?</b><br>On your device. Progress saves at the start of each day; after a win or a loss the campaign starts over.</p>
+<p><b>How do I turn off sound or music?</b><br>Tap "?" in the game → "Sound" or "Music".</p>
+<p><b>How do I get a refund?</b><br>Refunds are handled by the store: Google Play through your Google account's order page, the App Store at reportaproblem.apple.com.</p>
+<p><b>I'm a teacher and want to run a lesson with the game.</b><br>Email us and we'll share the lesson plan and classroom access.</p>
+<p><b>Is it about a real war?</b><br>It is a simplified model based on conversations with soldiers: the sides are generic and some numbers are game assumptions.</p>
+</div>
+<footer><a href="./"><span data-uk>← На головну</span><span data-en>← Home</span></a> · <a href="privacy.html"><span data-uk>Приватність</span><span data-en>Privacy</span></a> · <a href="support.html"><span data-uk>Підтримка</span><span data-en>Support</span></a></footer>
+</div><script>var T_UK='Підтримка · Тримай смугу',T_EN='Support · Hold the Line';</script><script>function setLang(l){document.documentElement.lang=l==='en'?'en':'uk';document.getElementById('bUk').classList.toggle('on',l!=='en');document.getElementById('bEn').classList.toggle('on',l==='en');document.title=l==='en'?T_EN:T_UK;try{localStorage.setItem('htl_lang',l)}catch(e){}}
+document.getElementById('bUk').onclick=function(){setLang('uk')};document.getElementById('bEn').onclick=function(){setLang('en')};
+var s=null;try{s=localStorage.getItem('htl_lang')}catch(e){}var q=(location.search.match(/lang=(en|uk)/)||[])[1];setLang(q||s||((navigator.language||'').indexOf('uk')===0?'uk':'en'));</script></body></html>
